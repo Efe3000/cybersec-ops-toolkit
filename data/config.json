@@ -1,0 +1,10 @@
+{
+    "toolkit": "CyberSec Ops Toolkit 2.0",
+    "version": "1.0.0",
+    "author": "efeos",
+    "default_scan_path": "data/",
+    "default_ports": "1-1024",
+    "default_screenshot_path": "data/screenshots/shot.png",
+    "quarantine_dir": "data/quarantine",
+    "reports_dir": "reports/"
+}

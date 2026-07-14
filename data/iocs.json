@@ -1,0 +1,20 @@
+{
+    "suspicious_extensions": [
+        ".exe", ".bat", ".vbs", ".ps1", ".sh"
+    ],
+    "suspicious_patterns": [
+        "password=",
+        "api_key=",
+        "eval(",
+        "exec(",
+        "base64.b64decode",
+        "subprocess.call"
+    ],
+    "suspicious_keywords": [
+        "malware",
+        "trojan",
+        "exploit",
+        "payload",
+        "reverse_shell"
+    ]
+}
